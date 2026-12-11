@@ -1,6 +1,6 @@
 # Hi, I'm Gurvinder Singh Sran 👋
 
-**Cybersecurity Analyst | IT Support & Systems Administration **
+## Cybersecurity Analyst | IT Support & Systems Administration ##
 <br/><a href="https://www.linkedin.com/in/gurvinder-singh-sran-978a4aa6/">LinkedIn<img src="https:/img.shields.io/badge/-LinkedIn-b1" /></a>
 ---
 
